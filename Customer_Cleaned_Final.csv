@@ -1,0 +1,466 @@
+﻿customer_id,customer_name,email,phone,city,state,country,customer_type,status,registration_date,Email_Quality,Phone_Quality
+CUST-00348,Ibrahim  Johnson,ibrahim.johnson348@outlook.com,2348573967724,Owerri,IM,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00177,Ada Umeh,ada.umeh177@hotmail.com,2347114368302,Lagos,LA,NIGERIA,Individual,,9/13/2023,Valid,Valid
+CUST-00117,Ada Musa,ada.musa117@hotmail.com,2348832523945,Ibadan,OY,NIGERIA,Business,Inactive,2/16/2022,Valid,Valid
+CUST-00036,Peter Musa,peter.musa36@gmail.com,2349016336823,Abeokuta,OG,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00197,Ibrahim Umeh,,2348232487639,Uyo,AK,NIGERIA,Business,Inactive,,Missing,Valid
+CUST-00430,Michael Adebayo,michael.adebayo430@yahoo,2347673051588,Abeokuta,OG,NIGERIA,Business,Inactive,1/21/2021,Invalid,Valid
+CUST-00379,Michael Adeyemi,michael.adeyemi379@gmail.com,,Abuja,,NIGERIA,Business,Active,4/20/2021,Valid,Missing
+CUST-00291,Tunde Johnson,tunde.johnson291@outlook.com,2347576399200,Kano,,NIGERIA,Individual,Inactive,3/16/2021,Valid,Valid
+CUST-00383,Mary Abdullahi,mary.abdullahi383@company.com,2348489409606,Owerri,IM,NIGERIA,Individual,,6/20/2022,Valid,Valid
+CUST-00449,David Johnson,david.johnson449@gmail.com,2349023932435,Owerri,IM,NIGERIA,Business,Inactive,3/28/2021,Valid,Valid
+CUST-00216,Kemi Ojo,kemi.ojo216@yahoo.com,2348252721942,Ibadan,OY,NIGERIA,,Inactive,,Valid,Valid
+CUST-00071,Ruth Ibrahim,ruth.ibrahim71@outlook.com,2348825990828,Abuja,FC,NIGERIA,Individual,Active,10/22/2021,Valid,Valid
+CUST-00129,Ada Ibrahim,ada.ibrahim129@gmail.com,,Enugu,EN,NIGERIA,Individual,Inactive,,Valid,Missing
+CUST-00368,Ibrahim Bello,ibrahim.bello368@company.com,2347555813105,Jos,PL,NIGERIA,Individual,Active,2/27/2021,Valid,Valid
+CUST-00434,Emeka Johnson,emeka.johnson434@hotmail.com,,Abuja,FC,NIGERIA,Individual,Active,5/19/2022,Valid,Missing
+CUST-00452,Yusuf Thomas,yusuf.thomas293@hotmail.com,2347229721422,Ibadan,OY,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00017,Michael Okafor,michael.okafor17@outlook.com,2348887040856,Abuja,FC,NIGERIA,Individual,Active,5/27/2022,Valid,Valid
+CUST-00191,Blessing Adebayo,blessing.adebayo191@hotmail.com,2348486205760,Port Harcourt,RI,NIGERIA,Business,Active,6/16/2025,Valid,Valid
+CUST-00217,Yusuf Obi,yusuf.obi217@company.com,2347017560839,Kano,KN,NIGERIA,Individual,Inactive,2/28/2024,Valid,Valid
+CUST-00243,Zainab Williams,zainab.williams243@hotmail.com,2348618680084,Ibadan,OY,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00137,Grace Bello,grace.bello137@company.com,2347318544479,Enugu,EN,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00432,Blessing Sani,blessing.sani432hotmail.com,2347010026909,Uyo,AK,NIGERIA,Business,Active,,Invalid,Valid
+CUST-00183,Emeka Sani,emeka.sani183@company.com,2347757666675,Lagos,LA,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00005,Yusuf Ogunleye,yusuf.ogunleye5@hotmail.com,2348151541058,Lagos,LA,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00143,David  Lawal,david.lawal143@yahoo.com,,Kaduna,KD,NIGERIA,Individual,Inactive,8/22/2022,Valid,Missing
+CUST-00306,Tunde Ibrahim,tunde.ibrahim306@yahoo.com,2348185218335,Kaduna,KD,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00013,Fatima Abdullahi,fatima.abdullahi13@hotmail.com,2348280778650,Abeokuta,OG,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00223,Ruth Musa,ruth.musa223@gmail.com,2347791042371,Uyo,AK,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00062,Michael Okafor,michael.okafor62@outlook.com,8618075518,Enugu,EN,NIGERIA,Individual,Inactive,7/13/2025,Valid,Invalid
+CUST-00213,Samuel Ojo,samuel.ojo213@outlook.com,2347965500086,Abuja,FC,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00351,Kemi Okafor,kemi.okafor351@gmail.com,2347525170243,Lagos,LA,NIGERIA,Business,Active,,Valid,Valid
+CUST-00092,David Ekanem,david.ekanem92@yahoo.com,2348950798732,Ibadan,OY,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00053,Grace Musa,grace.musa53@company.com,2347719811309,Kaduna,KD,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00178,Grace Umeh,grace.umeh178@gmail.com,2347684370545,Ibadan,OY,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00315,Amina Obi,amina.obi315@yahoo.com,2348750662896,Port Harcourt,RI,NIGERIA,Business,Inactive,9/13/2025,Valid,Valid
+CUST-00375,Amina Ogunleye,amina.ogunleye375@hotmail,2348136947190,Lagos,LA,NIGERIA,Individual,Active,,Invalid,Valid
+CUST-00350,Michael Lawal,michael.lawal350@outlook.com,2347337820608,Port Harcourt,RI,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00400,Blessing Garba,blessing.garba400@company,8475467145,Benin City,ED,NIGERIA,Individual,Inactive,8/28/2025,Invalid,Invalid
+CUST-00225,Ruth Obi,ruth.obi225@company.com,2348350821411,Port Harcourt,RI,NIGERIA,Individual,Active,10/24/2024,Valid,Valid
+CUST-00414,Ibrahim Ojo,ibrahim.ojo414@hotmail.com,2348364532166,Kaduna,,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00041,Fatima Adeyemi,fatima.adeyemi41@outlook.com,2348930548036,Kano,KN,NIGERIA,Individual,Active,1/26/2023,Valid,Valid
+CUST-00114,Tunde Abdullahi,tunde.abdullahi114@company.com,2348870113799,Abuja,,NIGERIA,Business,Active,10/13/2022,Valid,Valid
+CUST-00259,Fatima Garba,,2347645320882,Ibadan,OY,NIGERIA,Individual,Inactive,,Missing,Valid
+CUST-00058,Tunde  Obi,tunde.obi58@outlook.com,2348614428359,Uyo,AK,NIGERIA,Business,Active,,Valid,Valid
+CUST-00179,Chinedu Musa,chinedu.musa179@yahoo.com,2348629598963,Uyo,AK,NIGERIA,Individual,Active,8/23/2024,Valid,Valid
+CUST-00352,Tunde Adeyemi,tunde.adeyemi352@hotmail.com,2347482142970,Kaduna,KD,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00105,Zainab Sani,zainab.sani105@company.com,2347573748917,Enugu,EN,NIGERIA,Business,Active,1/27/2023,Valid,Valid
+CUST-00046,Kemi Williams,kemi.williams46@company.com,2347711138924,Abeokuta,OG,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00120,Ngozi Thomas,ngozi.thomas120@yahoo.com,2348349152542,Kano,KN,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00328,Emeka Adebayo,emeka.adebayo328@company.com,2347280449010,Kaduna,KD,NIGERIA,Individual,Active,8/19/2023,Valid,Valid
+CUST-00266,Yusuf Nwosu,yusuf.nwosu266@yahoo.com,2348185581263,Benin City,ED,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00044,David Williams,david.williams44@hotmail.com,2347477672768,Lagos,LA,NIGERIA,Business,Active,,Valid,Valid
+CUST-00364,Emeka Ojo,emeka.ojo364@gmail.com,7194177379,Kano,KN,NIGERIA,Individual,Active,,Valid,Invalid
+CUST-00097,Michael Bello,michael.bello97@outlook.com,2347876920863,Uyo,AK,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00263,Samuel Ogunleye,,2348388790254,Ibadan,OY,NIGERIA,Individual,Active,,Missing,Valid
+CUST-00067,Amina Ekanem,amina.ekanem67@outlook.com,,Lagos,LA,NIGERIA,INDIVIDUAL,Active,2/21/2021,Valid,Missing
+CUST-00021,Amina Lawal,amina.lawal21@yahoo.com,8263665529,Kaduna,KD,NIGERIA,Individual,Active,,Valid,Invalid
+CUST-00010,Mary Williams,mary.williams10@gmail.com,2347453082198,Kano,KN,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00297,Ruth Ekanem,ruth.ekanem297@company,2347057801892,Port Harcourt,RI,,Business,Inactive,8/24/2022,Invalid,Valid
+CUST-00038,Chinedu Bello,chinedu.bello38@hotmail.com,2348781011470,Abeokuta,OG,NIGERIA,Business,Active,,Valid,Valid
+CUST-00290,Emeka Sani,emeka.sani290@gmail.com,2348556590303,Benin City,ED,NIGERIA,Individual,Inactive,4/18/2025,Valid,Valid
+CUST-00181,Emeka Ibrahim,emeka.ibrahim181@gmail.com,2347102541155,Kano,KN,NIGERIA,Business,Active,,Valid,Valid
+CUST-00014,Peter Okafor,peter.okafor14@gmail.com,2348463961867,Abeokuta,OG,NIGERIA,Individual,Inactive,5/18/2023,Valid,Valid
+CUST-00160,Fatima Ojo,fatima.ojo160@hotmail.com,2347949634581,Abuja,FC,NIGERIA,Individual,Inactive,5/21/2023,Valid,Valid
+CUST-00395,Daniel Bello,daniel.bello395@company.com,2348031497376,Kano,KN,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00210,Peter Musa,peter.musa210@outlook.com,2348037116100,Abeokuta,OG,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00402,Ada Abdullahi,ada.abdullahi402@yahoo.com,2348736156180,Port Harcourt,RI,NIGERIA,Business,Active,,Valid,Valid
+CUST-00052,Daniel Lawal,daniel.lawal52@outlook.com,2347998554532,Jos,PL,NIGERIA,Business,Active,8/15/2022,Valid,Valid
+CUST-00200,Fatima Bello,fatima.bello200@yahoo.com,2348929898512,Uyo,AK,NIGERIA,Business,Inactive,8/23/2021,Valid,Valid
+CUST-00180,Amina Ogunleye,amina.ogunleye180@yahoo.com,2348178548129,Ibadan,OY,NIGERIA,,Active,10/24/2025,Valid,Valid
+CUST-00269,Peter Lawal,peter.lawal269@hotmail.com,2347633920613,Jos,PL,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00174,Emeka  Williams,emeka.williams174@company.com,2347899067268,Kaduna,KD,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00390,Grace Adeyemi,grace.adeyemi390@gmail.com,2347684439354,Kano,KN,NIGERIA,,Active,,Valid,Valid
+CUST-00245,Emeka Umeh,emeka.umeh245@yahoo.com,2347470575081,Jos,PL,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00220,David Williams,david.williams220@outlook.com,,Enugu,,NIGERIA,INDIVIDUAL,Active,,Valid,Missing
+CUST-00023,Ruth Lawal,ruth.lawal23@yahoo.com,2348684957391,Uyo,AK,NIGERIA,,Active,,Valid,Valid
+CUST-00362,Zainab Ibrahim,zainab.ibrahim362@yahoo.com,2347292297961,Abuja,FC,NIGERIA,Individual,Active,10/25/2021,Valid,Valid
+CUST-00280,Samuel Nwosu,samuel.nwosu280@company.com,8021129093,Owerri,IM,NIGERIA,Business,Active,,Valid,Invalid
+CUST-00232,Fatima Musa,,2349051520590,Lagos,LA,NIGERIA,Business,Inactive,2/23/2023,Missing,Valid
+CUST-00398,Zainab Ojo,zainab.ojo398@outlook.com,7485851589,Uyo,AK,NIGERIA,Individual,Active,5/27/2025,Valid,Invalid
+CUST-00164,Mary Bello,mary.bello164@yahoo.com,2347084057080,Kaduna,KD,NIGERIA,Business,Active,,Valid,Valid
+CUST-00135,Ada Umeh,ada.umeh135@company.com,2347234191702,Kaduna,KD,NIGERIA,Individual,Inactive,9/15/2022,Valid,Valid
+CUST-00271,Ada Abdullahi,ada.abdullahi271@outlook.com,2347363495357,Owerri,IM,NIGERIA,Business,Active,,Valid,Valid
+CUST-00233,Michael Nwosu,michael.nwosu233@company.com,2347582253075,Ibadan,OY,NIGERIA,Individual,Active,12/18/2023,Valid,Valid
+CUST-00293,Yusuf Thomas,yusuf.thomas293@hotmail.com,2347229721422,Ibadan,OY,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00171,Yusuf Johnson,yusuf.johnson171@hotmail.com,2347331255284,Jos,PL,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00317,Emeka  Adeyemi,emeka.adeyemi317@yahoo.com,2348154505717,Kano,KN,NIGERIA,Business,Active,,Valid,Valid
+CUST-00433,Mary Garba,mary.garba433@gmail.com,2348453305578,Ibadan,OY,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00405,Yusuf Lawal,yusuf.lawal405@hotmail.com,2347241632372,Kaduna,KD,NIGERIA,Individual,Active,3/14/2022,Valid,Valid
+CUST-00083,Ngozi Musa,ngozi.musa83@outlook.com,7385347785,Ibadan,OY,NIGERIA,Individual,,,Valid,Invalid
+CUST-00056,Samuel Abdullahi,samuel.abdullahi56@company.com,2347997613291,Owerri,IM,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00393,Daniel Ekanem,daniel.ekanem393@company.com,2347569651749,Owerri,IM,NIGERIA,Individual,Active,5/22/2023,Valid,Valid
+CUST-00188,Fatima Bello,fatima.bello188@hotmail.com,2347079422089,Owerri,IM,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00424,Mary Ibrahim,mary.ibrahim424@company.com,2348370767994,Abeokuta,OG,NIGERIA,,Active,8/26/2023,Valid,Valid
+CUST-00463,Grace Adeyemi,grace.adeyemi211@hotmail.com,2347892540903,Port Harcourt,RI,NIGERIA,Business,Active,,Valid,Valid
+CUST-00294,Yusuf Williams,yusuf.williams294@hotmail.com,2347718840562,Enugu,EN,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00040,Grace Johnson,grace.johnson40@gmail.com,2348792279157,Kaduna,KD,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00384,Emeka Musa,emeka.musa384@yahoo,2348565152563,Port Harcourt,RI,NIGERIA,Business,Active,,Invalid,Valid
+CUST-00048,Ruth Nwosu,ruth.nwosu48@gmail.com,2348522104808,Kano,KN,NIGERIA,Individual,Inactive,1/14/2025,Valid,Valid
+CUST-00024,Daniel  Umeh,daniel.umeh24@hotmail.com,2348002927833,Benin City,ED,,Individual,Active,12/28/2021,Valid,Valid
+CUST-00100,Daniel Adeyemi,daniel.adeyemi100@company.com,,Ibadan,,NIGERIA,Individual,Active,8/20/2024,Valid,Missing
+CUST-00150,David Musa,david.musa150@company.com,2348045035878,Abeokuta,OG,NIGERIA,Individual,Active,11/17/2023,Valid,Valid
+CUST-00397,Grace Ekanem,grace.ekanem397@yahoo.com,2347796760503,Benin City,ED,NIGERIA,,,6/13/2022,Valid,Valid
+CUST-00060,Fatima Ibrahim,fatima.ibrahim60@yahoo.com,2348517023559,Benin City,ED,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00070,David Lawal,david.lawal70@outlook.com,2348236514049,Lagos,LA,NIGERIA,Individual,Active,7/22/2024,Valid,Valid
+CUST-00436,Michael Umeh,michael.umeh436@yahoo.com,2349035995637,Ibadan,OY,NIGERIA,Individual,Active,7/26/2021,Valid,Valid
+CUST-00012,Ruth Williams,ruth.williams12@yahoo.com,2347297065154,Enugu,EN,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00240,Ngozi Eze,ngozi.eze240@yahoo.com,2348570066595,Enugu,EN,NIGERIA,Individual,Active,11/15/2023,Valid,Valid
+CUST-00124,Blessing Okafor,blessing.okafor124@company.com,2347265404788,Kano,KN,NIGERIA,Business,Inactive,6/15/2023,Valid,Valid
+CUST-00142,David Sani,david.sani142@hotmail.com,2348864213687,Enugu,EN,NIGERIA,Business,Inactive,1/24/2023,Valid,Valid
+CUST-00367,Ada Eze,ada.eze367@gmail.com,2347025677300,Port Harcourt,RI,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00462,Tunde Thomas,tunde.thomas208@company.com,2347725032543,Owerri,IM,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00322,Yusuf Ekanem,yusuf.ekanem322@outlook.com,2348511943941,Port Harcourt,RI,NIGERIA,Business,Active,,Valid,Valid
+CUST-00073,Michael Eze,michael.eze73@outlook.com,2348364908620,Benin City,ED,NIGERIA,Business,Active,8/27/2022,Valid,Valid
+CUST-00252,Daniel  Abdullahi,daniel.abdullahi252@hotmail.com,2347804148703,Port Harcourt,RI,NIGERIA,Business,Active,8/13/2024,Valid,Valid
+CUST-00187,Ibrahim Ekanem,ibrahim.ekanem187@yahoo.com,2348783235320,Enugu,EN,NIGERIA,Business,Active,11/25/2024,Valid,Valid
+CUST-00128,Daniel Eze,daniel.eze128@company.com,2347876422184,Uyo,AK,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00289,Amina Bello,amina.bello289@company.com,2347199853977,Enugu,EN,NIGERIA,Business,Active,,Valid,Valid
+CUST-00394,Chinedu Williams,chinedu.williams394@company.com,2348803573808,Jos,PL,NIGERIA,Individual,Active,3/16/2021,Valid,Valid
+CUST-00274,Yusuf Thomas,yusuf.thomas274@hotmail.com,2347033783714,Uyo,AK,NIGERIA,Business,Active,,Valid,Valid
+CUST-00250,Emeka  Okafor,emeka.okafor250@outlook.com,2348753319954,Benin City,ED,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00392,Daniel Abdullahi,daniel.abdullahi392@hotmail.com,2347337377804,Jos,PL,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00284,Yusuf Thomas,,2349080740981,Jos,PL,NIGERIA,Business,Inactive,6/25/2021,Missing,Valid
+CUST-00107,Mary Nwosu,mary.nwosu107@yahoo.com,2348227926094,Owerri,IM,NIGERIA,Individual,Inactive,4/13/2024,Valid,Valid
+CUST-00265,Ngozi Adebayo,ngozi.adebayo265@gmail.com,2347454853727,Kano,KN,NIGERIA,Business,Active,,Valid,Valid
+CUST-00090,Amina Sani,amina.sani90@company.com,2348009129364,Uyo,AK,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00148,Fatima Abdullahi,fatima.abdullahi148@gmail.com,2348447336798,Jos,PL,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00147,Daniel Ojo,daniel.ojo147@yahoo.com,2347794682962,Enugu,EN,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00447,Mary Umeh,mary.umeh447@company.com,2347576190043,Uyo,AK,NIGERIA,Business,Active,2/24/2023,Valid,Valid
+CUST-00336,Yusuf Abdullahi,yusuf.abdullahi336@outlook.com,2348551410974,Uyo,,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00027,Peter Okafor,peter.okafor27@yahoo.com,2347357150385,Abuja,FC,NIGERIA,Individual,Inactive,8/14/2024,Valid,Valid
+CUST-00337,Ngozi Bello,,2348615864733,Abuja,FC,NIGERIA,Business,Inactive,,Missing,Valid
+CUST-00276,David Eze,david.eze276@yahoo.com,2347517476634,Kaduna,KD,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00141,Grace Bello,grace.bello141@gmail.com,2348598992631,Benin City,ED,NIGERIA,Individual,Inactive,6/24/2022,Valid,Valid
+CUST-00235,David Sani,david.sani235@hotmail.com,2347215918537,Enugu,EN,NIGERIA,Individual,Inactive,3/22/2021,Valid,Valid
+CUST-00015,Daniel Abdullahi,daniel.abdullahi15@gmail.com,2349048304102,Uyo,AK,NIGERIA,Individual,Active,12/24/2023,Valid,Valid
+CUST-00165,Ibrahim Umeh,,2347877825588,Kano,KN,NIGERIA,Individual,Inactive,6/25/2025,Missing,Valid
+CUST-00382,Blessing Lawal,blessing.lawal382@outlook.com,2347648035732,Abuja,FC,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00342,Michael Bello,michael.bello342@company.com,2347145025099,Lagos,LA,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00043,Tunde Sani,tunde.sani43@yahoo.com,2348581760148,Lagos,LA,NIGERIA,Business,Active,,Valid,Valid
+CUST-00136,Ada Okafor,ada.okafor136@hotmail.com,234881,Lagos,LA,,Business,Inactive,7/13/2021,Valid,Invalid
+CUST-00303,Amina Obi,amina.obi303@outlook.com,2347893300427,Abuja,FC,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00332,Samuel Sani,samuel.sani332@gmail.com,,Abeokuta,OG,NIGERIA,Business,Active,,Valid,Missing
+CUST-00457,Yusuf Johnson,yusuf.johnson313@hotmail.com,2347908468869,Jos,PL,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00093,Emeka Thomas,emeka.thomas93@company.com,2348978245899,Owerri,IM,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00349,Kemi Bello,kemi.bello349@company.com,2348347616499,Kano,KN,NIGERIA,Business,Active,,Valid,Valid
+CUST-00158,Ibrahim Johnson,ibrahim.johnson158@gmail.com,2347314486569,Ibadan,OY,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00438,Blessing Ogunleye,blessing.ogunleye438@company.com,2347104339701,Kaduna,KD,NIGERIA,Individual,Active,1/20/2021,Valid,Valid
+CUST-00106,Fatima Ojo,fatima.ojo106@hotmail.com,2347741148029,Kaduna,KD,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00283,Fatima Bello,fatima.bello283@outlook.com,2347115312215,Kaduna,KD,NIGERIA,Individual,,,Valid,Valid
+CUST-00007,David  Williams,david.williams7@hotmail.com,,Kano,KN,NIGERIA,Business,Inactive,6/27/2022,Valid,Missing
+CUST-00131,Mary Ibrahim,mary.ibrahim131@company.com,,Port Harcourt,RI,NIGERIA,Individual,Active,,Valid,Missing
+CUST-00078,Peter Ibrahim,peter.ibrahim78@hotmail.com,2348387065905,Owerri,IM,NIGERIA,Individual,Active,8/23/2024,Valid,Valid
+CUST-00354,Blessing Bello,blessing.bello354@outlook.com,2348661137605,Uyo,AK,NIGERIA,Individual,Inactive,5/28/2023,Valid,Valid
+CUST-00413,Ngozi Nwosu,ngozi.nwosu413@yahoo,2347071019522,Lagos,LA,NIGERIA,Individual,Inactive,1/15/2023,Invalid,Valid
+CUST-00025,Blessing Adebayo,,2347411436544,Abuja,FC,NIGERIA,Individual,Inactive,,Missing,Valid
+CUST-00153,Kemi Ekanem,kemi.ekanem153@outlook.com,2347154780945,Abeokuta,OG,NIGERIA,Business,Active,12/13/2021,Valid,Valid
+CUST-00302,Ada Umeh,ada.umeh302@hotmail.com,,Benin City,ED,NIGERIA,,Inactive,10/22/2025,Valid,Missing
+CUST-00386,Mary Bello,mary.bello386@outlook.com,2347686161138,Ibadan,OY,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00094,Blessing Ogunleye,blessing.ogunleye94@company.com,2348060417158,Kaduna,KD,NIGERIA,Individual,Inactive,2/15/2025,Valid,Valid
+CUST-00416,Tunde Ogunleye,tunde.ogunleye416@gmail.com,2347612181836,Owerri,IM,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00116,Peter Abdullahi,peter.abdullahi116@hotmail.com,2349029878066,Abuja,FC,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00156,David Ibrahim,david.ibrahim156@company.com,2347859959427,Benin City,ED,NIGERIA,Business,Inactive,2/17/2024,Valid,Valid
+CUST-00109,Ada Eze,ada.eze109@hotmail.com,2347032958716,Kaduna,KD,NIGERIA,Individual,Active,3/24/2024,Valid,Valid
+CUST-00456,Emeka Johnson,emeka.johnson434@hotmail.com,,Abuja,FC,NIGERIA,Individual,Active,5/19/2022,Valid,Missing
+CUST-00285,Michael Ibrahim,michael.ibrahim285@company.com,2349021088871,Enugu,EN,NIGERIA,Business,Active,7/13/2022,Valid,Valid
+CUST-00144,Peter Umeh,peter.umeh144@outlook.com,2348232870378,Abuja,FC,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00388,Chinedu Williams,chinedu.williams388@hotmail.com,2349081130335,Uyo,AK,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00360,Grace Lawal,,2347286718802,Federal Capital Territory,FC,NIGERIA,Individual,Inactive,7/21/2021,Missing,Valid
+CUST-00229,Peter Umeh,peter.umeh229@outlook.com,2348310129483,Abeokuta,OG,NIGERIA,Business,,4/16/2022,Valid,Valid
+CUST-00088,Ada Ojo,ada.ojo88@company.com,2347920905059,Kano,KN,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00192,Daniel Bello,daniel.bello192@company.com,2348765964455,Benin City,ED,NIGERIA,Business,Active,,Valid,Valid
+CUST-00020,Blessing Umeh,blessing.umeh20@company.com,2347969559111,Uyo,AK,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00453,Ada Okafor,ada.okafor136@hotmail.com,234881,Lagos,LA,,Business,Inactive,7/13/2021,Valid,Invalid
+CUST-00365,Mary Johnson,mary.johnson365yahoo.com,2349079623182,Abuja,FC,NIGERIA,Individual,Inactive,,Invalid,Valid
+CUST-00312,Mary Eze,mary.eze312@outlook.com,2347251145868,Ibadan,OY,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00404,Blessing Ekanem,blessing.ekanem404@company.com,2347700351976,Benin City,ED,NIGERIA,Business,Active,5/28/2025,Valid,Valid
+CUST-00445,Samuel Ojo,samuel.ojo445@outlook.com,,Kano,KN,NIGERIA,Individual,Inactive,,Valid,Missing
+CUST-00244,Ibrahim Ibrahim,ibrahim.ibrahim244@gmail.com,2347999428128,Lagos,LA,NIGERIA,Business,Active,,Valid,Valid
+CUST-00096,Ruth Adeyemi,ruth.adeyemi96@hotmail.com,2348114466357,Port Harcourt,RI,NIGERIA,Individual,Inactive,8/21/2023,Valid,Valid
+CUST-00030,Chinedu Adeyemi,chinedu.adeyemi30@hotmail.com,2348079862962,Jos,PL,NIGERIA,Individual,Active,9/28/2022,Valid,Valid
+CUST-00186,Ibrahim Ibrahim,ibrahim.ibrahim186@gmail.com,2348656786582,Owerri,IM,NIGERIA,Individual,Active,12/19/2023,Valid,Valid
+CUST-00307,Samuel Williams,samuel.williams307@yahoo.com,2347400262869,Abeokuta,OG,NIGERIA,Business,Active,,Valid,Valid
+CUST-00435,Emeka Musa,emeka.musa435@company.com,2348280694643,Uyo,AK,NIGERIA,Individual,Inactive,6/17/2024,Valid,Valid
+CUST-00045,Samuel Okafor,samuel.okafor45@yahoo.com,2347855699176,Abeokuta,OG,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00054,Fatima Okafor,,2348020347521,Lagos,LA,NIGERIA,Business,Active,2/20/2024,Missing,Valid
+CUST-00103,David Johnson,david.johnson103@outlook,2348092794330,Uyo,AK,NIGERIA,Business,Inactive,5/23/2024,Invalid,Valid
+CUST-00077,Yusuf Ogunleye,yusuf.ogunleye77@gmail.com,2348109448574,Kaduna,KD,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00356,Ibrahim Lawal,ibrahim.lawal356@yahoo.com,2348572953035,Uyo,AK,NIGERIA,Individual,Inactive,4/18/2022,Valid,Valid
+CUST-00201,Grace Ekanem,grace.ekanem201@outlook.com,2348914120219,Kaduna,KD,NIGERIA,Business,Active,,Valid,Valid
+CUST-00098,Daniel Obi,daniel.obi98@hotmail.com,2348747119758,Kano,KN,NIGERIA,Business,Active,9/25/2021,Valid,Valid
+CUST-00087,Ruth Musa,ruth.musa87@yahoo.com,2347254372792,Abuja,FC,NIGERIA,Individual,Inactive,7/18/2025,Valid,Valid
+CUST-00047,Chinedu Eze,chinedu.eze47@hotmail.com,2347742357410,Jos,PL,NIGERIA,Individual,Inactive,6/24/2024,Valid,Valid
+CUST-00277,Zainab Williams,zainab.williams277@outlook.com,2349060076330,Abuja,FC,NIGERIA,Individual,Active,8/13/2025,Valid,Valid
+CUST-00344,Zainab Bello,zainab.bello344@gmail.com,2348098018469,Kano,,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00031,Tunde Bello,tunde.bello31@gmail.com,2348450007910,Jos,PL,NIGERIA,Individual,Active,4/28/2024,Valid,Valid
+CUST-00359,Zainab Bello,zainab.bello359@yahoo,2348926910167,Lagos,LA,NIGERIA,Business,Active,9/28/2024,Invalid,Valid
+CUST-00324,Mary Ibrahim,mary.ibrahim324hotmail.com,2348051104622,Abeokuta,OG,NIGERIA,Business,Inactive,,Invalid,Valid
+CUST-00199,Zainab Ogunleye,zainab.ogunleye199@hotmail,2347460786464,Owerri,IM,NIGERIA,Individual,Active,5/20/2024,Invalid,Valid
+CUST-00173,Peter Ibrahim,peter.ibrahim173@hotmail.com,2348941270100,Kano,KN,NIGERIA,Business,Inactive,4/27/2023,Valid,Valid
+CUST-00146,Ruth Williams,ruth.williams146@yahoo.com,2348591218943,Abuja,,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00176,Grace Abdullahi,,2348944130285,Kano,KN,NIGERIA,Individual,Active,3/17/2024,Missing,Valid
+CUST-00257,Samuel Adeyemi,samuel.adeyemi257@hotmail.com,2347503239763,Benin City,ED,NIGERIA,Individual,Inactive,4/18/2021,Valid,Valid
+CUST-00157,Samuel Adebayo,samuel.adebayo157@gmail.com,2348096254510,Port Harcourt,RI,NIGERIA,Individual,Inactive,2/21/2025,Valid,Valid
+CUST-00256,Yusuf Okafor,yusuf.okafor256@yahoo.com,2347144506121,Ibadan,OY,NIGERIA,Business,Active,,Valid,Valid
+CUST-00311,Ibrahim Ojo,ibrahim.ojo311yahoo.com,2348747489599,Jos,PL,NIGERIA,Individual,Active,,Invalid,Valid
+CUST-00061,Peter Ojo,peter.ojo61@gmail.com,2347444173470,Benin City,ED,NIGERIA,Individual,Active,7/27/2024,Valid,Valid
+CUST-00427,Zainab Lawal,zainab.lawal427@hotmail.com,2348827967916,Kano,KN,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00214,Blessing Thomas,blessing.thomas214@yahoo.com,2349067352114,Benin City,ED,NIGERIA,Business,Active,3/28/2023,Valid,Valid
+CUST-00125,David Ibrahim,david.ibrahim125@gmail.com,2348330466753,Uyo,AK,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00166,Grace Adebayo,grace.adebayo166@company.com,2348456808549,Abuja,FC,NIGERIA,Individual,Inactive,5/13/2023,Valid,Valid
+CUST-00361,Fatima Ibrahim,fatima.ibrahim361@outlook.com,2348827323265,Kano,KN,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00267,Emeka Ogunleye,emeka.ogunleye267@company.com,2348895824224,Enugu,EN,,Business,Inactive,8/16/2021,Valid,Valid
+CUST-00169,Kemi Umeh,kemi.umeh169@outlook.com,2347663284846,Lagos,LA,NIGERIA,Business,Active,,Valid,Valid
+CUST-00301,Ruth Williams,ruth.williams301@hotmail.com,2347227514200,Enugu,EN,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00431,Ngozi Abdullahi,ngozi.abdullahi431@yahoo.com,2348051358785,Jos,PL,NIGERIA,Business,Inactive,2/26/2022,Valid,Valid
+CUST-00340,Samuel Obi,samuel.obi340@gmail.com,2347517719123,Benin City,ED,NIGERIA,Individual,Active,11/16/2025,Valid,Valid
+CUST-00224,Amina Thomas,amina.thomas224@outlook.com,2349076768498,Uyo,,NIGERIA,Individual,Active,10/21/2025,Valid,Valid
+CUST-00465,Emeka Umeh,emeka.umeh190@outlook.com,2347586728204,Lagos,LA,NIGERIA,,Active,,Valid,Valid
+CUST-00355,Amina Umeh,amina.umeh355@outlook,2348210765751,Ibadan,OY,NIGERIA,Individual,Inactive,5/26/2025,Invalid,Valid
+CUST-00407,Ruth Thomas,ruth.thomas407@gmail.com,2347369796098,Uyo,AK,NIGERIA,Business,Active,,Valid,Valid
+CUST-00110,Michael Ogunleye,michael.ogunleye110@company.com,2348487571806,Enugu,EN,NIGERIA,Business,Inactive,11/13/2021,Valid,Valid
+CUST-00428,Ngozi Garba,ngozi.garba428@hotmail.com,2348137819528,Abuja,FC,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00455,Michael Adeyemi,michael.adeyemi185@hotmail.com,2347801660779,Abeokuta,,NIGERIA,Business,Active,,Valid,Valid
+CUST-00309,Grace Lawal,,234740,Abuja,FC,NIGERIA,Individual,Active,,Missing,Invalid
+CUST-00446,Ibrahim  Adebayo,ibrahim.adebayo446@gmail.com,234720,Benin City,ED,NIGERIA,Individual,Active,1/28/2021,Valid,Invalid
+CUST-00377,Ibrahim Abdullahi,ibrahim.abdullahi377@yahoo.com,,Port Harcourt,RI,NIGERIA,Individual,Active,,Valid,Missing
+CUST-00358,Blessing Musa,blessing.musa358@yahoo.com,2348137767937,Abuja,FC,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00167,Grace Lawal,grace.lawal167@yahoo.com,2348968698017,Abeokuta,OG,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00321,Tunde Thomas,tunde.thomas321@yahoo.com,2348747042086,Port Harcourt,RI,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00273,Fatima Ibrahim,fatima.ibrahim273@yahoo.com,2347019631144,Abuja,FC,NIGERIA,Business,Active,,Valid,Valid
+CUST-00248,Tunde Adebayo,,2347249623541,Kaduna,KD,NIGERIA,Business,,4/22/2025,Missing,Valid
+CUST-00278,Emeka Bello,emeka.bello278@gmail.com,2347200790800,Abeokuta,OG,NIGERIA,Business,Active,7/13/2024,Valid,Valid
+CUST-00325,Ada Bello,ada.bello325@gmail.com,,Abeokuta,OG,NIGERIA,Business,Inactive,12/17/2023,Valid,Missing
+CUST-00086,David Bello,david.bello86@hotmail.com,2347159090251,Benin City,ED,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00204,Ruth Bello,,2348379411620,Port Harcourt,RI,NIGERIA,Business,Active,,Missing,Valid
+CUST-00089,Ngozi Nwosu,ngozi.nwosu89gmail.com,2347337277536,Kano,KN,NIGERIA,Individual,Active,,Invalid,Valid
+CUST-00130,Zainab Nwosu,zainab.nwosu130@hotmail.com,2347196867173,Abuja,FC,NIGERIA,Individual,Active,4/22/2025,Valid,Valid
+CUST-00381,Fatima  Lawal,fatima.lawal381@yahoo.com,,Owerri,IM,NIGERIA,Individual,Inactive,,Valid,Missing
+CUST-00299,Daniel Williams,daniel.williams299@hotmail.com,2348284053173,Abuja,FC,NIGERIA,Business,Active,10/16/2024,Valid,Valid
+CUST-00102,Tunde Musa,tunde.musa102@gmail.com,2348185950875,Kaduna,KD,NIGERIA,Individual,Inactive,2/14/2022,Valid,Valid
+CUST-00175,Chinedu Obi,chinedu.obi175@company.com,2349006380130,Enugu,EN,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00057,Fatima Ojo,fatima.ojo57@company.com,2348200282924,Abeokuta,OG,NIGERIA,Business,Inactive,6/20/2024,Valid,Valid
+CUST-00055,Blessing Obi,blessing.obi55@yahoo.com,2347316907042,Benin City,ED,NIGERIA,Individual,Inactive,12/21/2021,Valid,Valid
+CUST-00026,Tunde Ogunleye,tunde.ogunleye26@yahoo.com,2348877944287,Uyo,AK,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00063,Samuel Ogunleye,samuel.ogunleye63@hotmail.com,2347062330333,Benin City,ED,NIGERIA,Individual,Inactive,6/13/2024,Valid,Valid
+CUST-00202,David Nwosu,david.nwosu202@yahoo.com,2348697313221,Port Harcourt,RI,NIGERIA,Business,Inactive,1/16/2023,Valid,Valid
+CUST-00253,Peter Johnson,peter.johnson253@outlook.com,2347254762794,Abeokuta,OG,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00196,Fatima Bello,fatima.bello196@outlook.com,2347777712462,Ibadan,OY,NIGERIA,INDIVIDUAL,Inactive,10/13/2021,Valid,Valid
+CUST-00372,Michael Sani,michael.sani372@hotmail.com,234713,Kaduna,KD,NIGERIA,Individual,Inactive,,Valid,Invalid
+CUST-00408,Blessing Adebayo,blessing.adebayo408@yahoo.com,2347105851560,Owerri,IM,NIGERIA,Business,Active,8/24/2023,Valid,Valid
+CUST-00074,Kemi Ogunleye,kemi.ogunleye74@company.com,2348663529841,Jos,PL,NIGERIA,Business,Inactive,8/16/2024,Valid,Valid
+CUST-00118,Ruth Musa,ruth.musa118@outlook.com,2347047114926,Owerri,IM,NIGERIA,Individual,,11/27/2024,Valid,Valid
+CUST-00212,Mary Adebayo,mary.adebayo212outlook.com,2349094599991,Owerri,IM,NIGERIA,Individual,,3/13/2023,Invalid,Valid
+CUST-00016,Emeka Garba,emeka.garba16@yahoo.com,2347328219838,Jos,PL,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00075,Samuel Bello,samuel.bello75@hotmail.com,2347523692741,Kano,KN,NIGERIA,Business,Inactive,8/25/2025,Valid,Valid
+CUST-00022,Grace Adeyemi,grace.adeyemi22@gmail.com,2348104141864,Enugu,EN,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00215,Tunde Obi,,2348071078308,Kaduna,KD,NIGERIA,Individual,Inactive,,Missing,Valid
+CUST-00422,Ngozi Johnson,ngozi.johnson422@yahoo.com,2348932063216,Kaduna,KD,NIGERIA,Business,Active,,Valid,Valid
+CUST-00341,Ibrahim Adebayo,ibrahim.adebayo341@hotmail.com,2348848583996,Port Harcourt,RI,NIGERIA,Business,Active,10/27/2024,Valid,Valid
+CUST-00018,Ruth Bello,ruth.bello18@hotmail.com,2348752396592,Abuja,FC,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00193,Grace Adebayo,grace.adebayo193@outlook.com,2347658194845,Abeokuta,OG,NIGERIA,Individual,Inactive,10/15/2024,Valid,Valid
+CUST-00151,Blessing Thomas,blessing.thomas151@gmail.com,2347438995323,Lagos,LA,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00032,Ruth Thomas,ruth.thomas32@company.com,2347176058026,Lagos,LA,NIGERIA,Business,Inactive,11/14/2025,Valid,Valid
+CUST-00403,Daniel Nwosu,daniel.nwosu403@yahoo.com,2348791233550,Abeokuta,,NIGERIA,Individual,Active,5/20/2023,Valid,Valid
+CUST-00139,Daniel Ojo,daniel.ojo139@hotmail.com,2347727850098,Ibadan,OY,NIGERIA,Business,Active,8/27/2024,Valid,Valid
+CUST-00226,Chinedu Lawal,chinedu.lawal226@gmail.com,2347409706235,Owerri,IM,NIGERIA,Business,Active,,Valid,Valid
+CUST-00112,Daniel Eze,daniel.eze112@gmail.com,2347952792433,Abeokuta,OG,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00008,Ngozi Ogunleye,ngozi.ogunleye8@gmail.com,2348308098873,Owerri,IM,NIGERIA,Individual,Active,3/21/2025,Valid,Valid
+CUST-00079,Emeka Ibrahim,emeka.ibrahim79@yahoo.com,2347657572445,Benin City,ED,NIGERIA,Business,Inactive,10/22/2023,Valid,Valid
+CUST-00437,Fatima  Nwosu,fatima.nwosu437@gmail.com,2348266355716,Owerri,IM,NIGERIA,Business,Active,3/17/2021,Valid,Valid
+CUST-00084,Chinedu Adeyemi,chinedu.adeyemi84@outlook.com,2348497692434,Kaduna,KD,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00076,Amina Obi,amina.obi76@yahoo.com,2348047005518,Enugu,EN,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00335,Ibrahim Musa,ibrahim.musa335@hotmail.com,2348660993733,Port Harcourt,RI,NIGERIA,Individual,Active,3/27/2022,Valid,Valid
+CUST-00003,Samuel Ojo,samuel.ojo3@outlook,2348738238661,Jos,PL,NIGERIA,Business,Inactive,1/28/2022,Invalid,Valid
+CUST-00080,Daniel Ekanem,daniel.ekanem80@outlook.com,2348509369501,Enugu,EN,NIGERIA,Business,Active,5/15/2023,Valid,Valid
+CUST-00270,Ruth Ibrahim,ruth.ibrahim270@company.com,2348405759888,Uyo,AK,NIGERIA,Business,Inactive,6/22/2023,Valid,Valid
+CUST-00209,Chinedu Lawal,chinedu.lawal209@yahoo.com,2348647031905,Kano,KN,NIGERIA,Individual,Inactive,7/19/2025,Valid,Valid
+CUST-00419,Zainab Sani,zainab.sani419@outlook.com,2347985690740,Benin City,ED,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00409,Mary Musa,mary.musa409@outlook.com,2348809999222,Kano,KN,NIGERIA,Individual,Active,12/16/2021,Valid,Valid
+CUST-00295,Mary Thomas,mary.thomas295@yahoo.com,2348028665588,Owerri,IM,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00198,Zainab Ibrahim,zainab.ibrahim198@gmail.com,2348579849733,Abuja,FC,NIGERIA,Business,Active,,Valid,Valid
+CUST-00320,Grace Ojo,grace.ojo320@yahoo.com,2347450709931,Abuja,FC,NIGERIA,Business,Inactive,12/26/2025,Valid,Valid
+CUST-00327,Grace Ekanem,grace.ekanem327@yahoo.com,2349079040302,Benin City,ED,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00140,Mary Sani,mary.sani140@outlook.com,2347803805316,Enugu,EN,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00168,Emeka Ekanem,emeka.ekanem168@outlook.com,2348746301024,Benin City,ED,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00279,Amina Abdullahi,amina.abdullahi279@hotmail.com,2348815331909,Abuja,FC,NIGERIA,Individual,Active,11/14/2023,Valid,Valid
+CUST-00066,Mary Adebayo,mary.adebayo66outlook.com,2348614928797,Benin City,ED,NIGERIA,Individual,Inactive,,Invalid,Valid
+CUST-00101,Zainab Ekanem,zainab.ekanem101@outlook.com,7940847139,Port Harcourt,RI,NIGERIA,Individual,Active,8/23/2021,Valid,Invalid
+CUST-00410,Emeka Ojo,emeka.ojo410@outlook.com,2348565084823,Enugu,EN,NIGERIA,Individual,Inactive,10/14/2021,Valid,Valid
+CUST-00454,David Williams,david.williams220@outlook.com,,Enugu,,NIGERIA,INDIVIDUAL,Active,,Valid,Missing
+CUST-00439,David Sani,david.sani439@hotmail.com,2347265418383,Uyo,AK,NIGERIA,Individual,Active,5/18/2024,Valid,Valid
+CUST-00155,Blessing Okafor,blessing.okafor155@yahoo.com,2348720826209,Enugu,EN,NIGERIA,Individual,Inactive,8/20/2023,Valid,Valid
+CUST-00132,Mary Johnson,mary.johnson132@gmail.com,2347595443193,Jos,PL,NIGERIA,Business,Active,3/28/2022,Valid,Valid
+CUST-00421,David Obi,david.obi421@outlook.com,2347593743259,Abuja,FC,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00115,Samuel Ojo,samuel.ojo115@outlook.com,2347986920128,Abeokuta,OG,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00218,Ibrahim Williams,ibrahim.williams218@gmail.com,2347860242491,Enugu,EN,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00371,Zainab Ogunleye,zainab.ogunleye371@yahoo.com,2347074409104,Uyo,AK,NIGERIA,Individual,Inactive,10/20/2025,Valid,Valid
+CUST-00091,Ada Bello,ada.bello91yahoo.com,,Abeokuta,OG,NIGERIA,Individual,Inactive,,Invalid,Missing
+CUST-00211,Grace Adeyemi,grace.adeyemi211@hotmail.com,2347892540903,Port Harcourt,RI,NIGERIA,Business,Active,,Valid,Valid
+CUST-00227,Daniel Nwosu,daniel.nwosu227@company.com,8664240339,Benin City,ED,NIGERIA,Individual,Active,8/20/2021,Valid,Invalid
+CUST-00443,Chinedu Ekanem,chinedu.ekanem443@yahoo.com,2348477906645,Uyo,AK,NIGERIA,Individual,Active,6/16/2022,Valid,Valid
+CUST-00451,Grace Eze,grace.eze444@hotmail.com,2347320285356,Jos,PL,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00300,Ibrahim Ekanem,ibrahim.ekanem300@gmail.com,7234869052,Jos,,NIGERIA,Individual,Active,4/25/2023,Valid,Invalid
+CUST-00152,Mary Eze,mary.eze152@hotmail.com,2348604200608,Lagos,LA,NIGERIA,Business,Active,3/14/2022,Valid,Valid
+CUST-00334,Daniel Johnson,daniel.johnson334@gmail.com,2347491659652,Uyo,AK,NIGERIA,Individual,Inactive,2/13/2021,Valid,Valid
+CUST-00345,Ruth Bello,ruth.bello345@hotmail.com,2348567573678,Kano,KN,NIGERIA,Individual,Active,4/28/2021,Valid,Valid
+CUST-00319,Daniel Eze,daniel.eze319@yahoo.com,2347639325062,Owerri,IM,NIGERIA,Business,Inactive,1/28/2024,Valid,Valid
+CUST-00415,Michael Thomas,michael.thomas415@yahoo.com,2349062701792,Uyo,AK,NIGERIA,Business,Inactive,8/28/2025,Valid,Valid
+CUST-00264,Chinedu Ogunleye,chinedu.ogunleye264@company.com,8294765242,Benin City,ED,NIGERIA,Individual,Inactive,,Valid,Invalid
+CUST-00260,Peter  Obi,peter.obi260@outlook.com,2349022041422,Lagos,LA,NIGERIA,Business,Inactive,11/21/2024,Valid,Valid
+CUST-00412,Emeka Garba,emeka.garba412@yahoo.com,2348676146260,Benin City,ED,NIGERIA,Individual,Active,9/28/2025,Valid,Valid
+CUST-00440,Amina Musa,amina.musa440@gmail.com,2348422671343,Benin City,ED,NIGERIA,Individual,Inactive,5/17/2025,Valid,Valid
+CUST-00426,Grace Ibrahim,grace.ibrahim426@yahoo.com,2348598178641,Enugu,EN,NIGERIA,Business,Inactive,5/28/2024,Valid,Valid
+CUST-00037,Zainab Musa,zainab.musa37@yahoo.com,2348541060435,Jos,PL,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00442,Yusuf Nwosu,yusuf.nwosu442@company.com,2349089758694,Kano,KN,NIGERIA,Business,Active,,Valid,Valid
+CUST-00363,Tunde Ojo,tunde.ojo363@outlook.com,2347872979057,Uyo,AK,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00159,Tunde Obi,tunde.obi159@company.com,2348631823747,Uyo,AK,NIGERIA,Business,Inactive,8/19/2025,Valid,Valid
+CUST-00001,David Okafor,david.okafor1@outlook.com,2347525901256,Owerri,IM,NIGERIA,,Inactive,,Valid,Valid
+CUST-00042,David Umeh,david.umeh42@hotmail.com,2349091299074,Kaduna,KD,NIGERIA,Individual,Active,12/20/2022,Valid,Valid
+CUST-00035,Fatima Umeh,fatima.umeh35@yahoo.com,2347793553385,Abuja,FC,NIGERIA,Business,Active,,Valid,Valid
+CUST-00380,Mary Thomas,mary.thomas380@yahoo.com,2347731774475,Ibadan,OY,NIGERIA,Individual,Active,3/23/2023,Valid,Valid
+CUST-00069,Zainab Umeh,,2348304054050,Port Harcourt,,NIGERIA,,Inactive,,Missing,Valid
+CUST-00330,Daniel Nwosu,daniel.nwosu330@yahoo.com,2348894397889,Owerri,IM,NIGERIA,Business,Active,5/21/2022,Valid,Valid
+CUST-00011,Blessing Ojo,blessing.ojo11@outlook.com,2347299853838,Port Harcourt,RI,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00459,Zainab Williams,zainab.williams277@outlook.com,2349060076330,Abuja,FC,NIGERIA,Individual,Active,8/13/2025,Valid,Valid
+CUST-00401,Emeka Bello,emeka.bello401@gmail.com,2348078254690,Benin City,ED,NIGERIA,Individual,,9/19/2025,Valid,Valid
+CUST-00238,Michael Abdullahi,michael.abdullahi238@outlook.com,2348882791627,Owerri,IM,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00190,Emeka Umeh,emeka.umeh190@outlook.com,2347586728204,Lagos,LA,NIGERIA,,Active,,Valid,Valid
+CUST-00444,Grace Eze,grace.eze444@hotmail.com,2347320285356,Jos,PL,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00396,Emeka Bello,emeka.bello396@gmail.com,2347662183872,Uyo,AK,NIGERIA,Business,Inactive,7/26/2024,Valid,Valid
+CUST-00258,Samuel Lawal,samuel.lawal258@company.com,2348284018419,Enugu,EN,NIGERIA,Individual,Inactive,11/25/2023,Valid,Valid
+CUST-00298,Grace Sani,grace.sani298@hotmail.com,2347298884880,Abeokuta,OG,NIGERIA,Business,Active,5/21/2022,Valid,Valid
+CUST-00194,Ibrahim Ojo,ibrahim.ojo194@outlook.com,234832,Lagos,LA,NIGERIA,Individual,Inactive,5/14/2021,Valid,Invalid
+CUST-00039,Zainab Abdullahi,zainab.abdullahi39@hotmail.com,2348184724684,Owerri,IM,NIGERIA,Individual,Active,7/23/2025,Valid,Valid
+CUST-00095,Mary Thomas,mary.thomas95@gmail.com,2347196122998,Kano,KN,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00004,Zainab Johnson,zainab.johnson4@outlook.com,2347219494902,Ibadan,OY,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00399,David Bello,david.bello399@outlook.com,2348735553673,Abeokuta,OG,NIGERIA,Individual,Active,7/18/2025,Valid,Valid
+CUST-00286,Yusuf Musa,yusuf.musa286@gmail.com,2347176175288,Ibadan,OY,NIGERIA,Individual,,,Valid,Valid
+CUST-00082,Michael Ogunleye,michael.ogunleye82@company.com,2349097247606,Owerri,IM,NIGERIA,Business,Active,9/25/2025,Valid,Valid
+CUST-00126,Ada Musa,ada.musa126@hotmail.com,2347250559668,Abeokuta,OG,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00329,David Ojo,david.ojo329@gmail.com,2348995941889,Lagos,,NIGERIA,Business,Active,3/28/2024,Valid,Valid
+CUST-00184,Kemi Umeh,kemi.umeh184@company.com,2348168407115,Abuja,FC,NIGERIA,Individual,Inactive,9/17/2025,Valid,Valid
+CUST-00425,Peter Abdullahi,peter.abdullahi425@gmail.com,8010994238,Kano,KN,NIGERIA,Individual,Inactive,,Valid,Invalid
+CUST-00373,Ngozi  Garba,ngozi.garba373@company.com,2348706919325,Ibadan,OY,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00206,Tunde Abdullahi,tunde.abdullahi206@yahoo.com,2347743078904,Enugu,EN,NIGERIA,Business,Active,5/17/2021,Valid,Valid
+CUST-00268,Ngozi Umeh,ngozi.umeh268@hotmail.com,2347098173171,Enugu,EN,NIGERIA,Individual,Inactive,4/19/2022,Valid,Valid
+CUST-00406,Ruth Eze,ruth.eze406@company.com,2348890077202,Kano,KN,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00050,Daniel Adebayo,daniel.adebayo50@outlook.com,2348190591741,Benin City,ED,NIGERIA,Business,Active,,Valid,Valid
+CUST-00374,Ibrahim Lawal,ibrahim.lawal374@outlook.com,2347834042444,Kaduna,KD,NIGERIA,Business,Active,,Valid,Valid
+CUST-00411,Ngozi Sani,ngozi.sani411@hotmail.com,2348630999427,Owerri,IM,NIGERIA,,Active,6/17/2021,Valid,Valid
+CUST-00236,Michael Obi,michael.obi236@yahoo.com,2348623306634,Abeokuta,OG,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00068,Ngozi Okafor,ngozi.okafor68@yahoo.com,2347512271361,Jos,PL,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00338,Mary Johnson,mary.johnson338@outlook.com,2348384312142,Ibadan,,NIGERIA,,,,Valid,Valid
+CUST-00346,Daniel Eze,daniel.eze346@company.com,2348307457640,Uyo,AK,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00222,Mary  Thomas,mary.thomas222@yahoo,2347843863540,Enugu,EN,NIGERIA,Business,Inactive,12/20/2023,Invalid,Valid
+CUST-00331,Ibrahim Ogunleye,ibrahim.ogunleye331@outlook.com,2348427021795,Abuja,FC,NIGERIA,Business,Inactive,3/21/2021,Valid,Valid
+CUST-00343,Blessing Garba,blessing.garba343@company.com,2348647356186,Kano,KN,,Individual,Active,7/14/2024,Valid,Valid
+CUST-00195,Ibrahim Garba,ibrahim.garba195@yahoo.com,2349046099650,Owerri,IM,NIGERIA,Business,Active,,Valid,Valid
+CUST-00288,Fatima Bello,fatima.bello288@hotmail.com,2347963884456,Port Harcourt,RI,NIGERIA,Business,Active,9/18/2025,Valid,Valid
+CUST-00033,Ngozi  Adebayo,ngozi.adebayo33@outlook.com,2347849943635,Ibadan,OY,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00162,Grace Thomas,grace.thomas162@company.com,2347825669838,Jos,PL,NIGERIA,Individual,Inactive,10/15/2025,Valid,Valid
+CUST-00028,Chinedu Abdullahi,chinedu.abdullahi28@gmail.com,2347838424338,Benin City,ED,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00378,Ruth Lawal,ruth.lawal378company.com,2349036605857,Port Harcourt,RI,NIGERIA,Business,Active,,Invalid,Valid
+CUST-00308,Yusuf Nwosu,,2347922457705,Uyo,AK,NIGERIA,Individual,Inactive,1/13/2022,Missing,Valid
+CUST-00002,Chinedu Okafor,chinedu.okafor2@yahoo.com,2347499635468,Abuja,FC,NIGERIA,Individual,Inactive,10/17/2021,Valid,Valid
+CUST-00228,Peter Adebayo,peter.adebayo228@hotmail.com,2348128453589,Abeokuta,OG,NIGERIA,Business,Inactive,6/13/2022,Valid,Valid
+CUST-00145,Amina Abdullahi,amina.abdullahi145@outlook.com,2348978986755,Kano,KN,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00370,Blessing Obi,blessing.obi370@hotmail.com,2348467188569,Lagos,LA,NIGERIA,Individual,Active,3/14/2023,Valid,Valid
+CUST-00314,Michael  Musa,michael.musa314@yahoo.com,2347675555433,Port Harcourt,RI,NIGERIA,Individual,Inactive,8/27/2025,Valid,Valid
+CUST-00387,Amina Ogunleye,amina.ogunleye387@yahoo.com,8488584303,Ibadan,OY,NIGERIA,Individual,Active,,Valid,Invalid
+CUST-00450,Ruth Ojo,ruth.ojo450@company.com,2347815508577,Port Harcourt,RI,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00163,Ruth Nwosu,ruth.nwosu163@company.com,2348021405554,Enugu,,NIGERIA,Business,Active,3/17/2021,Valid,Valid
+CUST-00133,David Okafor,david.okafor133@gmail.com,2347769319430,Port Harcourt,RI,NIGERIA,Business,Active,,Valid,Valid
+CUST-00353,Grace Lawal,grace.lawal353@gmail.com,2348078124707,Enugu,EN,NIGERIA,Individual,Active,1/22/2022,Valid,Valid
+CUST-00255,Samuel Ojo,samuel.ojo255@yahoo.com,2347591953290,Enugu,EN,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00246,Daniel Ekanem,daniel.ekanem246@company.com,2348722271125,Uyo,AK,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00296,Michael  Lawal,michael.lawal296@outlook.com,2347807572612,Ibadan,OY,NIGERIA,Individual,,,Valid,Valid
+CUST-00019,Peter Abdullahi,peter.abdullahi19@company.com,2348873535693,Kano,KN,NIGERIA,Individual,Inactive,7/20/2022,Valid,Valid
+CUST-00172,Chinedu Sani,chinedu.sani172@yahoo.com,2349082175672,Enugu,EN,NIGERIA,Business,Active,10/15/2023,Valid,Valid
+CUST-00006,Ruth  Nwosu,ruth.nwosu6@gmail.com,2347098407116,Owerri,IM,NIGERIA,Individual,Active,4/22/2023,Valid,Valid
+CUST-00304,Mary Ojo,mary.ojo304@company.com,2348037075688,Ibadan,OY,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00207,Peter Ogunleye,peter.ogunleye207@outlook.com,2348319474684,Port Harcourt,RI,NIGERIA,Individual,Active,2/18/2025,Valid,Valid
+CUST-00221,Chinedu Adeyemi,chinedu.adeyemi221@outlook.com,2348726503530,Port Harcourt,RI,NIGERIA,Individual,Active,9/16/2024,Valid,Valid
+CUST-00154,Ada Bello,ada.bello154@company,2347921880985,Enugu,EN,NIGERIA,Business,Active,7/19/2024,Invalid,Valid
+CUST-00065,Daniel Johnson,daniel.johnson65@yahoo.com,2347107985429,Uyo,AK,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00108,Michael Williams,,2348063710167,Benin City,ED,NIGERIA,Business,Active,,Missing,Valid
+CUST-00127,David Eze,david.eze127@company.com,2347291336327,Ibadan,,NIGERIA,Business,Active,8/13/2023,Valid,Valid
+CUST-00282,Tunde Lawal,tunde.lawal282@company.com,2348792398423,Ibadan,OY,NIGERIA,Business,Inactive,7/28/2025,Valid,Valid
+CUST-00281,Tunde Adebayo,tunde.adebayo281@yahoo,2348260650447,Lagos,LA,NIGERIA,Individual,Inactive,,Invalid,Valid
+CUST-00104,Samuel Ojo,samuel.ojo104@yahoo.com,2347823744701,Kaduna,KD,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00059,Zainab Ojo,zainab.ojo59@outlook.com,2347503571130,Abuja,FC,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00009,Ada Williams,ada.williams9@company.com,2347471619987,Kano,KN,NIGERIA,Individual,Active,6/22/2021,Valid,Valid
+CUST-00034,Grace Okafor,grace.okafor34@company.com,2348209019634,Uyo,AK,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00072,Peter Sani,peter.sani72@outlook.com,2347148083460,Abeokuta,OG,NIGERIA,Individual,Inactive,11/17/2023,Valid,Valid
+CUST-00122,Fatima Ekanem,fatima.ekanem122@company.com,2348077596047,Enugu,EN,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00323,Fatima Sani,fatima.sani323@outlook.com,2348861970518,Lagos,LA,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00182,David Obi,david.obi182@company.com,2347035294642,Jos,PL,NIGERIA,Individual,Active,9/21/2025,Valid,Valid
+CUST-00464,Samuel Sani,samuel.sani332@gmail.com,,Abeokuta,OG,NIGERIA,Business,Active,,Valid,Missing
+CUST-00458,Samuel Lawal,samuel.lawal258@company.com,2348284018419,Enugu,EN,NIGERIA,Individual,Inactive,11/25/2023,Valid,Valid
+CUST-00064,Fatima Thomas,fatima.thomas64@gmail.com,2348947614909,Kaduna,KD,NIGERIA,Individual,Active,10/13/2025,Valid,Valid
+CUST-00113,Mary Adeyemi,mary.adeyemi113@outlook.com,2347804965109,Kano,KN,NIGERIA,Business,Active,3/14/2022,Valid,Valid
+CUST-00161,Kemi  Bello,,2347970477640,Kano,,NIGERIA,Business,Active,,Missing,Valid
+CUST-00219,Peter Musa,peter.musa219@hotmail.com,2348082880510,Abuja,FC,NIGERIA,Individual,Active,9/15/2023,Valid,Valid
+CUST-00251,Daniel Umeh,daniel.umeh251@gmail.com,2348162139768,Owerri,IM,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00417,Samuel Ibrahim,samuel.ibrahim417@yahoo.com,2347577852581,Abeokuta,OG,NIGERIA,Individual,Active,7/21/2025,Valid,Valid
+CUST-00231,Peter Ogunleye,peter.ogunleye231@gmail.com,2348231532048,Kano,,NIGERIA,Business,Inactive,9/22/2024,Valid,Valid
+CUST-00423,Amina Obi,amina.obi423@outlook.com,2348947577755,Kano,KN,NIGERIA,Individual,Active,7/14/2024,Valid,Valid
+CUST-00287,Mary Umeh,mary.umeh287@gmail.com,2347011156648,Abuja,FC,NIGERIA,Business,,,Valid,Valid
+CUST-00333,Fatima Lawal,fatima.lawal333@company.com,2348460251791,Ibadan,OY,NIGERIA,INDIVIDUAL,Active,1/15/2021,Valid,Valid
+CUST-00389,Peter Williams,peter.williams389@hotmail.com,2348693784757,Abuja,FC,NIGERIA,Individual,Inactive,10/28/2022,Valid,Valid
+CUST-00119,Ruth Adeyemi,ruth.adeyemi119@hotmail.com,2348788507918,Jos,PL,,Business,Active,,Valid,Valid
+CUST-00326,Michael Adebayo,michael.adebayo326@gmail.com,2348865965208,Jos,PL,NIGERIA,Business,Inactive,12/25/2021,Valid,Valid
+CUST-00205,Peter Lawal,peter.lawal205@yahoo.com,2347929040692,Port Harcourt,RI,NIGERIA,Individual,Inactive,1/17/2021,Valid,Valid
+CUST-00385,Tunde Thomas,tunde.thomas385@company.com,2347474368936,Enugu,EN,NIGERIA,Business,Active,10/21/2021,Valid,Valid
+CUST-00366,Zainab Abdullahi,zainab.abdullahi366@hotmail.com,2348835242331,Lagos,LA,NIGERIA,Individual,Active,9/15/2025,Valid,Valid
+CUST-00138,Yusuf Garba,yusuf.garba138@hotmail.com,2348085662671,Kano,KN,NIGERIA,Individual,Active,7/20/2021,Valid,Valid
+CUST-00029,Fatima Nwosu,fatima.nwosu29@yahoo.com,2349080287523,Kano,KN,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00347,Fatima Okafor,fatima.okafor347@hotmail.com,2349046586706,Port Harcourt,RI,NIGERIA,Business,Active,,Valid,Valid
+CUST-00391,Blessing Abdullahi,,2348174772893,Owerri,IM,NIGERIA,Business,Active,,Missing,Valid
+CUST-00272,Peter Adeyemi,peter.adeyemi272@gmail.com,2348801885866,Kaduna,KD,NIGERIA,,Inactive,2/28/2021,Valid,Valid
+CUST-00339,Emeka Nwosu,emeka.nwosu339@company.com,2348094191388,Kaduna,KD,NIGERIA,Business,Active,,Valid,Valid
+CUST-00241,Mary Musa,mary.musa241@yahoo.com,2347376872454,Jos,PL,,Business,Inactive,11/20/2024,Valid,Valid
+CUST-00418,Michael Johnson,michael.johnson418@yahoo.com,2348290942502,Abeokuta,OG,NIGERIA,Business,Inactive,1/26/2022,Valid,Valid
+CUST-00249,Kemi Ojo,kemi.ojo249@hotmail.com,2347283348305,Lagos,,NIGERIA,Individual,Inactive,7/17/2024,Valid,Valid
+CUST-00460,Daniel Nwosu,daniel.nwosu330@yahoo.com,2348894397889,Owerri,IM,NIGERIA,Business,Active,5/21/2022,Valid,Valid
+CUST-00292,Zainab Sani,zainab.sani292@hotmail.com,2348680763786,Kano,KN,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00081,David Nwosu,david.nwosu81@gmail.com,2348595324933,Enugu,EN,NIGERIA,Individual,Active,12/18/2022,Valid,Valid
+CUST-00262,Emeka Johnson,emeka.johnson262@gmail.com,2348207714638,Uyo,AK,NIGERIA,Individual,Inactive,7/14/2025,Valid,Valid
+CUST-00310,Zainab Obi,zainab.obi310@outlook.com,2348281985093,Kaduna,KD,NIGERIA,Individual,Inactive,10/13/2024,Valid,Valid
+CUST-00461,Mary Thomas,mary.thomas295@yahoo.com,2348028665588,Owerri,IM,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00237,Ruth Ibrahim,ruth.ibrahim237@gmail.com,2348961145897,Kaduna,KD,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00441,David Garba,david.garba441@company.com,2347252833061,Owerri,IM,NIGERIA,Business,Active,,Valid,Valid
+CUST-00051,Yusuf Lawal,yusuf.lawal51@hotmail.com,2348176686193,Kano,KN,NIGERIA,,Active,1/27/2023,Valid,Valid
+CUST-00275,Amina Garba,amina.garba275@outlook.com,2348150488815,Owerri,IM,NIGERIA,Business,Active,,Valid,Valid
+CUST-00230,Samuel Musa,samuel.musa230@yahoo.com,,Kano,KN,NIGERIA,Business,Inactive,,Valid,Missing
+CUST-00134,Tunde  Ogunleye,tunde.ogunleye134@yahoo.com,2348592827405,Lagos,LA,NIGERIA,Individual,Inactive,9/14/2021,Valid,Valid
+CUST-00170,Samuel  Johnson,samuel.johnson170@gmail.com,234763,Port Harcourt,RI,NIGERIA,Individual,Inactive,2/28/2025,Valid,Invalid
+CUST-00185,Michael Adeyemi,michael.adeyemi185@hotmail.com,2347801660779,Abeokuta,,NIGERIA,Business,Active,,Valid,Valid
+CUST-00376,Samuel Ibrahim,samuel.ibrahim376@company.com,2348752959025,Kano,KN,NIGERIA,Individual,Inactive,12/26/2021,Valid,Valid
+CUST-00149,Yusuf Ojo,yusuf.ojo149@outlook.com,2347462930829,Benin City,ED,NIGERIA,Business,Inactive,9/25/2021,Valid,Valid
+CUST-00316,Michael Sani,michael.sani316@hotmail.com,2348049474223,Owerri,,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00085,Ruth Musa,ruth.musa85@hotmail.com,2347945899551,Uyo,AK,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00357,Amina Ibrahim,amina.ibrahim357@outlook.com,2348365674696,Kaduna,KD,NIGERIA,,Active,12/27/2021,Valid,Valid
+CUST-00239,Emeka Ojo,emeka.ojo239@company.com,,Abeokuta,OG,NIGERIA,Business,Inactive,3/16/2025,Valid,Missing
+CUST-00305,Mary Bello,mary.bello305@gmail.com,2348739861052,Kano,KN,NIGERIA,Business,Active,2/23/2021,Valid,Valid
+CUST-00123,Mary Eze,mary.eze123@gmail.com,2347302273390,Uyo,AK,NIGERIA,Business,Active,4/25/2024,Valid,Valid
+CUST-00247,Kemi Umeh,kemi.umeh247@company.com,2347240966557,Abuja,FC,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00234,Yusuf Lawal,yusuf.lawal234@yahoo.com,2347109017921,Ibadan,OY,NIGERIA,Individual,Active,9/22/2022,Valid,Valid
+CUST-00254,Amina Okafor,amina.okafor254@hotmail.com,2348446329922,Kano,KN,NIGERIA,Business,Active,9/24/2024,Valid,Valid
+CUST-00318,Ruth Eze,ruth.eze318@company.com,8767986352,Kano,,NIGERIA,Business,Active,,Valid,Invalid
+CUST-00429,Ngozi Adebayo,ngozi.adebayo429@company.com,2348917370302,Benin City,ED,NIGERIA,,Active,3/15/2023,Valid,Valid
+CUST-00448,David Williams,david.williams448@hotmail.com,2347583757114,Benin City,ED,NIGERIA,Individual,Active,7/27/2024,Valid,Valid
+CUST-00111,Mary Obi,mary.obi111@gmail.com,2348325984102,Kaduna,KD,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00203,Peter Johnson,peter.johnson203@gmail.com,2347141192988,Jos,PL,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00242,Grace Williams,grace.williams242@gmail.com,2347396814604,Abeokuta,OG,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00099,Mary Ogunleye,mary.ogunleye99@gmail.com,2349083455824,Enugu,EN,NIGERIA,Individual,Inactive,7/25/2025,Valid,Valid
+CUST-00189,Mary Musa,mary.musa189@hotmail.com,,Kaduna,KD,NIGERIA,Individual,Active,8/18/2023,Valid,Missing
+CUST-00420,Ruth Eze,ruth.eze420@company.com,2348422397496,Lagos,LA,NIGERIA,Business,Inactive,6/27/2025,Valid,Valid
+CUST-00121,Chinedu Lawal,chinedu.lawal121@yahoo.com,2347193559947,Enugu,,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00369,Ada Johnson,ada.johnson369@outlook.com,2347263126153,Abuja,FC,NIGERIA,Individual,Inactive,,Valid,Valid
+CUST-00049,Daniel Bello,daniel.bello49@outlook.com,2348338216051,Abeokuta,OG,NIGERIA,Business,Inactive,,Valid,Valid
+CUST-00261,Daniel Johnson,daniel.johnson261@hotmail.com,2347394877096,Kano,KN,NIGERIA,Individual,Active,9/25/2024,Valid,Valid
+CUST-00313,Yusuf Johnson,yusuf.johnson313@hotmail.com,2347908468869,Jos,PL,NIGERIA,Individual,Active,,Valid,Valid
+CUST-00208,Tunde Thomas,tunde.thomas208@company.com,2347725032543,Owerri,IM,NIGERIA,Individual,Active,,Valid,Valid
